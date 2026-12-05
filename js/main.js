@@ -234,7 +234,7 @@ document.querySelectorAll('.map-load').forEach(function(btn){
 });
 
 // Měření Google Ads – načítá se všem návštěvníkům bez lišty. Vypnout jde na stránce o ochraně údajů (volba se pamatuje v localStorage).
-const ADS = { id: 'AW-18566439737', form: 'qugTCL70oLYdELnGlZVF', call: '', key: 'ads-consent' }; // call: štítek konverze „klik na telefon“ – doplnit, až bude v Google Ads založená
+const ADS = { id: 'AW-18566439737', form: 'qugTCL70oLYdELnGlZVF', call: 'riMVCMaZg8YdELnGlZVF', key: 'ads-consent' }; // call: štítek konverze „Klik na telefon“ (založena 5. 12. 2026)
 window.dataLayer = window.dataLayer || [];
 function gtag() { dataLayer.push(arguments); }
 let adsOn = false;
