@@ -17,7 +17,7 @@
 <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png?v=2" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
-<link rel="stylesheet" href="css/style.css?v=504f36c8">
+<link rel="stylesheet" href="css/style.css?v=d635463f">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -293,30 +293,11 @@
 
 <section id="objednavka" class="section-light">
   <div class="wrap contact-grid">
-    <div class="contact-info">
+    <div>
       <h2>Objednejte si test</h2>
       <p class="lead">Napište mi auto a místo. Ozvu se obratem, nejpozději do 24 hodin.</p>
-      <ul>
-        <li>Termín do 24 h, i o víkendu</li>
-        <li>Přijedu i k prodejci</li>
-        <li>Certifikát hned na místě</li>
-        <li>Mimo Brno po dohodě</li>
-        <li>Platba hotově, převodem nebo <span class="btc-word">v&nbsp;<img class="btc-b" src="img/bitcoin.svg" alt="Bitcoinu" title="Bitcoin" width="16" height="16"></span></li>
-      </ul>
-      <p class="contact-direct">Spěcháte? Zavolejte.<br><a href="tel:+420721256963">+420 721 256 963</a><br><a href="mailto:evdiagnostika@gmail.com">evdiagnostika@gmail.com</a></p>
-      <div class="map-card" id="mapa">
-        <h3>Kde test probíhá</h3>
-        <p><strong>U Památníku 18, Brno-Kníničky</strong><br><span class="muted">Nemůžete přijet? Za 300 Kč navíc přijedu k vám nebo k prodejci (do 50 km od Brna).</span></p>
-        <div class="map-frame" data-src="https://www.google.com/maps?q=49.2351343,16.5254081&amp;z=17&amp;output=embed">
-          <button type="button" class="map-load">Zobrazit mapu</button>
-        </div>
-        <div class="map-links">
-          <a href="https://maps.app.goo.gl/7tdb4FNF4qSEf51BA" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Mapy</a>
-          <a href="https://mapy.cz/zakladni?q=U%20Pam%C3%A1tn%C3%ADku%2018%2C%20Brno-Kn%C3%ADni%C4%8Dky" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Mapy.cz</a>
-        </div>
-      </div>
     </div>
-    <div class="card">
+    <div class="card contact-form">
       <form id="order-form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="e40f4359-14de-4564-9b76-1c5ee3d3490b">
         <input type="hidden" name="subject" value="Nová objednávka – ev-diagnostika.cz">
@@ -348,12 +329,33 @@
         <p class="field-note">Ve všední dny testuji od 15:00, o víkendu kdykoli. Stačí čas od, nebo rozmezí. Přesný čas vám potvrdím.</p>
         <p class="field-note field-warn" id="time-warn" hidden>Ve všední dny můžu až od 15:00. Vyberte prosím pozdější čas, nebo víkend.</p>
         <div class="field" id="place-field" hidden><label for="f-place">Místo testu</label><input id="f-place" name="location" placeholder="adresa nebo obec" disabled></div>
-        <div class="field"><label for="f-link">Odkaz na inzerát (nepovinné)</label><input id="f-link" name="listing" type="url" placeholder="https://"></div>
-        <div class="field"><label for="f-msg">Zpráva</label><textarea id="f-msg" name="message" rows="3" placeholder="Cokoli dalšího, co bych měl vědět"></textarea></div>
+        <div class="field"><label for="f-link">Odkaz na inzerát (nepovinné)</label><input id="f-link" name="listing" inputmode="url" autocapitalize="off" placeholder="https://"></div>
+        <div class="field"><label for="f-msg">Zpráva (nepovinné)</label><textarea id="f-msg" name="message" rows="3" placeholder="Cokoli dalšího, co bych měl vědět"></textarea></div>
         <p class="consent">Odesláním souhlasíte se zpracováním údajů za účelem vyřízení objednávky. Více v <a href="ochrana-osobnich-udaju/">zásadách ochrany osobních údajů</a>.</p>
         <button type="submit" class="btn btn-primary">Odeslat objednávku</button>
         <p class="form-msg" id="form-msg" role="status"></p>
       </form>
+    </div>
+    <div class="contact-info">
+      <ul>
+        <li>Termín do 24 h, i o víkendu</li>
+        <li>Přijedu i k prodejci</li>
+        <li>Certifikát hned na místě</li>
+        <li>Mimo Brno po dohodě</li>
+        <li>Platba hotově, převodem nebo <span class="btc-word">v&nbsp;<img class="btc-b" src="img/bitcoin.svg" alt="Bitcoinu" title="Bitcoin" width="16" height="16"></span></li>
+      </ul>
+      <p class="contact-direct">Spěcháte? Zavolejte.<br><a href="tel:+420721256963">+420 721 256 963</a><br><a href="mailto:evdiagnostika@gmail.com">evdiagnostika@gmail.com</a></p>
+      <div class="map-card" id="mapa">
+        <h3>Kde test probíhá</h3>
+        <p><strong>U Památníku 18, Brno-Kníničky</strong><br><span class="muted">Nemůžete přijet? Za 300 Kč navíc přijedu k vám nebo k prodejci (do 50 km od Brna).</span></p>
+        <div class="map-frame" data-src="https://www.google.com/maps?q=49.2351343,16.5254081&amp;z=17&amp;output=embed">
+          <button type="button" class="map-load">Zobrazit mapu</button>
+        </div>
+        <div class="map-links">
+          <a href="https://maps.app.goo.gl/7tdb4FNF4qSEf51BA" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Mapy</a>
+          <a href="https://mapy.cz/zakladni?q=U%20Pam%C3%A1tn%C3%ADku%2018%2C%20Brno-Kn%C3%ADni%C4%8Dky" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Mapy.cz</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -396,7 +398,7 @@
   </div>
 </footer>
 <a href="tel:+420721256963" class="call-fab" aria-label="Zavolat">📞 Zavolat</a>
-<script src="js/main.js?v=65807f5c" defer></script>
+<script src="js/main.js?v=732dba0e" defer></script>
 
 </body>
 </html>
