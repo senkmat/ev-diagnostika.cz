@@ -246,7 +246,7 @@ form .field-warn{margin-top:-12px;color:#b45309;font-weight:600}
 .ads-choice .btn-line{background:none;border-color:var(--line);color:var(--text)}
 
 /* o mně, vybavení */
-.about-grid{align-items:center;gap:48px}
+.about{max-width:780px;margin:0 auto}
 .photo{border-radius:var(--radius);border:1px solid var(--line);box-shadow:0 10px 30px rgba(11,18,32,.12);width:100%}
-.todo{background:#fff7ec;color:var(--accent-dark);border:2px dashed var(--accent);border-radius:var(--radius);padding:14px 18px;font-weight:600}
-.todo-photo{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;text-align:center}
+.photo-fig{margin:0}
+.photo-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:10px}
