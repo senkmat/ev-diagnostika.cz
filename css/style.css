@@ -244,3 +244,9 @@ form .field-warn{margin-top:-12px;color:#b45309;font-weight:600}
 .ads-choice{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
 .ads-choice .btn{padding:9px 20px;font-size:.92rem}
 .ads-choice .btn-line{background:none;border-color:var(--line);color:var(--text)}
+
+/* o mně, vybavení */
+.about{max-width:780px;margin:0 auto}
+.photo{border-radius:var(--radius);border:1px solid var(--line);box-shadow:0 10px 30px rgba(11,18,32,.12);width:100%}
+.photo-fig{margin:0}
+.photo-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:10px}
