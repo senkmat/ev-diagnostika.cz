@@ -17,7 +17,7 @@
 <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png?v=2" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
-<link rel="stylesheet" href="../css/style.css?v=6bf04d62">
+<link rel="stylesheet" href="../css/style.css?v=d635463f">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -199,22 +199,7 @@
   </div>
 </section>
 
-<section id="about" class="section-light">
-  <div class="wrap">
-    <div class="about">
-      <h2>About me</h2>
-      <p>My name is Matěj Šenk and I test the batteries of electric cars and plug-in hybrids in and around Brno. I do every test in person and explain the result to you myself.</p>
-      <p>I'm a mechanical design engineer and I've been driving a Tesla Model 3 since 2025. Technology is close to me and I enjoy analysing measurement results in detail.</p>
-      <p>I don't sell cars, so I have no reason to make a result look better than it is. I'll tell you what I measured, even when it isn't good news.</p>
-      <div class="btns">
-        <a href="#order" class="btn btn-primary">Book a test</a>
-        <a href="equipment/" class="btn btn-outline">My equipment</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="audience">
+<section class="audience section-light">
   <div class="wrap">
     <h2 class="center">Who the test helps</h2>
     <div class="grid grid-3" style="margin-top:36px">
@@ -237,27 +222,17 @@
   </div>
 </section>
 
-<section id="dealers" class="b2b">
-  <div class="wrap grid grid-2" style="align-items:center;gap:48px">
-    <div>
-      <span class="tag" style="color:#ffc078">For dealers, car lots and companies</span>
-      <h2>A battery certificate for every EV you sell</h2>
-      <p>Buyers of used EVs mostly ask about the battery. An AVILOO certificate in the listing answers before they even call – the car sells faster and you can justify the price.</p>
-      <ul class="check-list">
-        <li>I come to you and test several cars at once</li>
-        <li>Volume pricing and regular visits</li>
-        <li>Certificate and a clear result image for your listing</li>
-        <li>Tests before trade-in – don't buy a car with a bad battery</li>
-        <li>Monthly invoicing</li>
-      </ul>
-      <a href="#order" class="btn btn-primary" data-package="3">Get a business offer</a>
-    </div>
-    <div class="card b2b-card">
-      <h3>Typical cooperation</h3>
-      <p><strong>Trade-in:</strong> I test the car before you buy it.</p>
-      <p><strong>Sales:</strong> a certificate for every EV and plug-in hybrid you offer.</p>
-      <p><strong>Fleets and leasing:</strong> battery condition when cars come back from lease.</p>
-      <p style="margin-top:18px"><a href="tel:+420721256963"><strong>+420 721 256 963</strong></a> – let's arrange a trial test.</p>
+<section id="about" class="dark">
+  <div class="wrap">
+    <div class="about">
+      <h2>About me</h2>
+      <p>My name is Matěj Šenk and I test the batteries of electric cars and plug-in hybrids in and around Brno. I do every test in person and explain the result to you myself.</p>
+      <p>I'm a mechanical design engineer and I've been driving a Tesla Model 3 since 2025. Technology is close to me and I enjoy analysing measurement results in detail.</p>
+      <p>I don't sell cars, so I have no reason to make a result look better than it is. I'll tell you what I measured, even when it isn't good news.</p>
+      <div class="btns">
+        <a href="#order" class="btn btn-primary">Book a test</a>
+        <a href="equipment/" class="btn btn-ghost">My equipment</a>
+      </div>
     </div>
   </div>
 </section>
@@ -317,9 +292,50 @@
 
 <section id="order" class="section-light">
   <div class="wrap contact-grid">
-    <div class="contact-info">
+    <div>
       <h2>Book a test</h2>
       <p class="lead">Tell me the car and the location. I'll get back to you quickly, within 24 hours at the latest.</p>
+    </div>
+    <div class="card contact-form">
+      <form id="order-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="e40f4359-14de-4564-9b76-1c5ee3d3490b">
+        <input type="hidden" name="subject" value="New inquiry (EN) – ev-diagnostika.cz">
+        <input type="hidden" name="from_name" value="Web ev-diagnostika.cz">
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="row">
+          <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel"></div>
+        </div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+        <div class="field">
+          <label for="f-package">Service</label>
+          <select id="f-package" name="service" required>
+            <option value="Test v Kníničkách (2 490 Kč)">Battery test in Kníničky – 2,490 CZK</option>
+            <option value="Test u zákazníka / u prodejce (2 790 Kč)">Test at your place or the seller's – 2,790 CZK</option>
+            <option value="Prověrka ojeté Tesly (3 990 Kč)">Used Tesla inspection – 3,990 CZK</option>
+          </select>
+        </div>
+        <div class="row">
+          <div class="field"><label for="f-car">Car (make and model)</label><input id="f-car" name="car" required placeholder="e.g. Tesla Model 3 LR"></div>
+          <div class="field"><label for="f-year">Year</label><input id="f-year" name="year" inputmode="numeric" required placeholder="e.g. 2021"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date" required></div>
+          <div class="field"><label for="f-time">Time (optional)</label>
+            <div class="time-range"><input id="f-time" name="time_from" type="time" step="900" aria-label="Time from"><span aria-hidden="true">–</span><input id="f-time-to" name="time_to" type="time" step="900" aria-label="Time to"></div>
+          </div>
+        </div>
+        <p class="field-note">On weekdays I test from 3 pm, at weekends any time. Pick a start time or a range. I will confirm the exact time.</p>
+        <p class="field-note field-warn" id="time-warn" hidden>On weekdays I am available from 3 pm. Please pick a later time or a weekend.</p>
+        <div class="field" id="place-field" hidden><label for="f-place">Test location</label><input id="f-place" name="location" placeholder="address or town" disabled></div>
+        <div class="field"><label for="f-link">Link to the listing (optional)</label><input id="f-link" name="listing" inputmode="url" autocapitalize="off" placeholder="https://"></div>
+        <div class="field"><label for="f-msg">Message (optional)</label><textarea id="f-msg" name="message" rows="3" placeholder="Anything else I should know"></textarea></div>
+        <p class="consent">By submitting you agree to the processing of your data to handle your request. More in the <a href="../ochrana-osobnich-udaju/" hreflang="cs">privacy policy</a> (in Czech).</p>
+        <button type="submit" class="btn btn-primary">Send request</button>
+        <p class="form-msg" id="form-msg" role="status"></p>
+      </form>
+    </div>
+    <div class="contact-info">
       <ul>
         <li>Appointment within 24 h, weekends too</li>
         <li>I can come to the seller</li>
@@ -339,46 +355,6 @@
           <a href="https://mapy.cz/zakladni?q=U%20Pam%C3%A1tn%C3%ADku%2018%2C%20Brno-Kn%C3%ADni%C4%8Dky" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Mapy.cz</a>
         </div>
       </div>
-    </div>
-    <div class="card">
-      <form id="order-form" action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="e40f4359-14de-4564-9b76-1c5ee3d3490b">
-        <input type="hidden" name="subject" value="New inquiry (EN) – ev-diagnostika.cz">
-        <input type="hidden" name="from_name" value="Web ev-diagnostika.cz">
-        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
-        <div class="row">
-          <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" required autocomplete="name"></div>
-          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel"></div>
-        </div>
-        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
-        <div class="field">
-          <label for="f-package">Service</label>
-          <select id="f-package" name="service" required>
-            <option value="Test v Kníničkách (2 490 Kč)">Battery test in Kníničky – 2,490 CZK</option>
-            <option value="Test u zákazníka / u prodejce (2 790 Kč)">Test at your place or the seller's – 2,790 CZK</option>
-            <option value="Prověrka ojeté Tesly (3 990 Kč)">Used Tesla inspection – 3,990 CZK</option>
-            <option value="Nabídka pro firmu / autobazar">Business / dealer offer</option>
-          </select>
-        </div>
-        <div class="row">
-          <div class="field"><label for="f-car">Car (make and model)</label><input id="f-car" name="car" required placeholder="e.g. Tesla Model 3 LR"></div>
-          <div class="field"><label for="f-year">Year</label><input id="f-year" name="year" inputmode="numeric" required placeholder="e.g. 2021"></div>
-        </div>
-        <div class="row">
-          <div class="field"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date" required></div>
-          <div class="field"><label for="f-time">Time (optional)</label>
-            <div class="time-range"><input id="f-time" name="time_from" type="time" step="900" aria-label="Time from"><span aria-hidden="true">–</span><input id="f-time-to" name="time_to" type="time" step="900" aria-label="Time to"></div>
-          </div>
-        </div>
-        <p class="field-note">On weekdays I test from 3 pm, at weekends any time. Pick a start time or a range. I will confirm the exact time.</p>
-        <p class="field-note field-warn" id="time-warn" hidden>On weekdays I am available from 3 pm. Please pick a later time or a weekend.</p>
-        <div class="field" id="place-field" hidden><label for="f-place">Test location</label><input id="f-place" name="location" placeholder="address or town" disabled></div>
-        <div class="field"><label for="f-link">Link to the listing (optional)</label><input id="f-link" name="listing" type="url" placeholder="https://"></div>
-        <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="3" placeholder="Anything else I should know"></textarea></div>
-        <p class="consent">By submitting you agree to the processing of your data to handle your request. More in the <a href="../ochrana-osobnich-udaju/" hreflang="cs">privacy policy</a> (in Czech).</p>
-        <button type="submit" class="btn btn-primary">Send request</button>
-        <p class="form-msg" id="form-msg" role="status"></p>
-      </form>
     </div>
   </div>
 </section>
@@ -409,7 +385,7 @@
       </div>
       <div>
         <h3>Services</h3>
-        <p><a href="#services">AVILOO battery test</a><br><a href="#services">Used Tesla inspection</a><br><a href="#dealers">For dealers and companies</a><br><a href="../certifikat/">Sample certificate</a><br><a href="equipment/">My equipment</a></p>
+        <p><a href="#services">AVILOO battery test</a><br><a href="#services">Used Tesla inspection</a><br><a href="../certifikat/">Sample certificate</a><br><a href="equipment/">My equipment</a></p>
       </div>
       <div>
         <h3>Operator</h3>
@@ -420,7 +396,7 @@
   </div>
 </footer>
 <a href="tel:+420721256963" class="call-fab" aria-label="Call">📞 Call</a>
-<script src="../js/main.js?v=65807f5c" defer></script>
+<script src="../js/main.js?v=732dba0e" defer></script>
 
 </body>
 </html>
